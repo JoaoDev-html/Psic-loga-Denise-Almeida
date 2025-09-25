@@ -1,0 +1,678 @@
+/* ESTILO GERAL  */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background-color: #fafafa96;
+    height: 100vh;
+}
+
+.interface{
+    max-width: 1280px;
+    margin: 0 auto ;
+}
+
+.flex{
+    display: flex;
+}
+
+.ngc-contato button{
+    padding: 10px 40px;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: rgb(0, 0, 248);
+    color: #fff;
+    border: 0;
+    border-radius: 30px ;
+    cursor: pointer;
+    transition: 2s;
+}
+
+h2.titulo{
+    color: #fff;
+    font-size: 38px;
+    text-align: center;
+}
+
+h2.titulo span{
+    color: blue;
+}
+
+ button:hover, form .btn-enviar input:hover{
+    box-shadow: 0px 0px 8px blue;
+    transform: scale(1.05);
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/* ESTILO DO CABEÇALHO */
+
+header{
+    padding: 40px 4%;
+    background-color: #00004b;
+    padding: 1%;
+    position: fixed;
+    top: 0;
+    left: 0%;
+    width: 100%;
+    z-index: 1000; /* Garante que o cabeçalho esteja acima de outros elementos */
+}
+
+header .interface{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a{
+ color: rgba(255, 255, 255, 0.425);
+ text-decoration: none ;
+ display: inline-block ;
+ transition:1s;
+ font-size: 16px;
+}
+
+header a:hover{
+    color: #fff;
+    transform: scale(1.20);
+
+}
+
+header nav ul{
+    list-style-type: none;
+}
+
+header nav ul li{
+    display: inline-block;
+    padding: 0 40px ;
+}
+
+header .interface img{
+    border: 0;
+    border-radius: 30px ;
+    width: 190px;
+}
+
+/* ESTILO DO TOPO DO SITE */
+
+.topo-do-site{
+    background-color: #0052ae;
+}
+
+.section.topo-do-site{
+    width: 100vw;
+    height: 100vh;
+    padding: 100px 4%;
+    margin: 120px;
+    padding: 120px;
+}
+
+.section.topo-do-site .flex{
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.topo-do-site .text-topo-site  h1{
+    color: #fff;
+    font-size: 80px;
+    line-height: 80px;
+    margin-top: 240px;
+    padding: 0 4%;
+}
+
+.topo-do-site .text-topo-site p{
+    color: #fff;
+    margin: 0px;
+    margin-bottom: 45px;
+    padding: 35px 4%;
+    font-size: 20px;
+}
+
+.topo-do-site img{
+    background-size: cover;
+    height: 800px;
+    border-radius: 10px;
+    margin-top: 0px;
+}
+
+.topo-do-site button{
+    margin: 20px 4%;
+}
+
+/* ESTILO DO SOBRE */
+
+section.sobre img{
+    height: 500px;
+    border-radius: 18%;
+}
+
+section.sobre{
+    padding: 100px 4%;
+    margin: 0px;
+    background-color: #083f7d;
+}
+
+section.sobre .flex{
+    align-items: center;
+    gap: 45px;
+}
+
+.sobre .text-sobre{
+    color: #fff;
+
+}
+
+.sobre .text-sobre h2{
+    font-size: 45px;
+    line-height: 60px;
+    margin-bottom: 40px;
+}
+
+.btn-social button{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    background-color: blue;
+    color: #fff;
+    font-size: 25px;
+    cursor: pointer;
+    margin: 2% 8px;
+    transition: .2s;
+}
+
+.sobre .text-sobre h2 span{
+    color: blue;
+    display: block;
+}
+
+.sobre .text-sobre p{
+    margin: 20px 0;
+    text-align: justify;
+    font-size: 14px;
+}
+
+
+/* ESTILO DAS ESPECIALIDADES */
+
+section.especialidades{
+    padding: 40px 4%;
+    margin: 0px;
+    background-color: #468ecd;   
+}
+
+section.especialidades .flex{
+    gap: 100px;
+    
+}
+
+.especialidades .especialidades-box{
+    background-color: #1447debd;
+    color: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 45px;
+    transition: .3s;
+}
+
+.especialidades .titulo{
+    font-size: 40px;
+}
+
+.especialidades .especialidades-box:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 50px #ebe6e679;
+}
+
+.especialidades .especialidades-box i{
+    font-size: 60px;
+    color: blue;
+    
+}
+
+.especialidades .especialidades-box h3{
+    font-size: 15px;
+    margin: 30px 0;
+}
+
+.especialidades .especialidades-box p{
+    font-size: 13px;
+
+}
+
+/* ESTILO PSICOTERAPIA */
+
+.psicoterapia img{
+    text-align: center;
+    height: 350px;
+    border-radius: 100px;
+    margin-top: 150px;
+}
+
+.psicoterapia{
+    background-color: #073d72;
+    padding: 40px 4%;
+}
+
+.psicoterapia .flex{
+    align-items: center;
+    justify-content: center;
+}
+
+.psicoterapia .text-psicoterapia  h1{
+    color: #fff;
+    font-size: 30px;
+    line-height: 100px;
+    margin-top: 50px;
+    padding: 0 4%;
+}
+
+.psicoterapia .text-psicoterapia p{
+    color: #fff;
+    margin: 0;
+    margin-bottom: 45px;
+    padding: 0 4%;
+}
+
+
+
+/* ESTILO ATENDIMENTO-LIBRAS */
+
+.atendimento-libras img{
+    height: 350px;
+    border-radius: 100px;
+}
+
+.atendimento-libras{
+    background-color: #17508d;
+    padding: 40px 4%;
+    justify-content: space-between;
+    display: grid;
+    box-shadow: 0 0 40px 10px #f3f3f386; /* coloca um efeito de sombreamento */
+
+ 
+}
+
+.atendimento-libras .flex{
+    align-items: center;
+    justify-content: center;
+}
+
+.atendimento-libras .text-atendimento  h1{
+    color: #fff;
+    font-size: 30px;
+    line-height: 100px;
+    margin-top: 50px;
+    padding: 0 4%;
+    
+}
+
+.atendimento-libras .text-atendimento p{
+    color: #fff;
+    margin: 0;
+    margin-bottom: 45px;
+    padding: 0 4%;
+}
+
+
+/* ESTILO FEEDBACK */
+
+section.feedback{
+    padding: 100px 4%;
+    margin: 0px;
+    background-color:#075f9b; 
+    box-shadow: 0 0 40px 10px #f3f3f386; /* coloca um efeito de sombreamento */
+}
+
+.feedback .titulo{
+    font-size: 35px;
+}
+
+
+
+section.feedback .flex{
+    gap: 100px;
+}
+
+.feedback .feedback-box{
+    padding: 20px;
+    margin-top: 80px;
+    text-align: center;
+    box-shadow: 6px 6px 10px #0000006e;
+    background-color: rgba(255, 255, 255, 0.822);
+    width: 550px;
+    height: 480px;
+    border-radius: 50px;
+}
+
+.stars .star{
+    width: 20px;
+}
+
+.feedback .feedback-box h3{
+    font-size: 15px;
+    margin: 5px 0;
+}
+
+.feedback img{
+    width: 150px;
+    border-radius: 100%;
+}
+
+.feedback .feedback-box p{
+    font-size: 13px;
+    margin: 15px;
+}
+
+
+/* ESTILO DO PORTFÓLIO */
+
+section.portfolio{
+    padding: 80px 4%;
+    box-shadow: 0 0 40px 10px #2222c785;
+    background-color:#00005d;
+}
+
+section.portfolio .flex{
+    justify-content: space-around;
+    margin-top: 60px;
+}
+
+.img-port{
+    width: 285px;
+    height: 460px;
+    background-size: cover;
+    background-position: 100% 0%;
+    transition: 4s;
+    cursor: pointer;
+    position: relative;
+    
+}
+
+.img-port:hover{
+    background-position: 100% 100%;
+}
+
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.432);
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-weight: 600;
+    color: rgb(255, 255, 255);
+    opacity: 0;
+    transition: .5s;
+    padding: 0 4%;
+    display: block;
+    align-items: center;
+    border-style: outset;
+
+}   
+
+.overlay h2{
+    font-size: 30px;
+    display: block;
+
+}
+
+
+.overlay p{
+    font-size: 15px;
+    align-items: center;
+
+
+}
+
+
+.overlay:hover a{
+    color: #fff;
+    text-decoration: none;
+    
+}
+
+.overlay:hover{
+    opacity: 1;
+}
+
+
+/*PERGUNTAS FREQUENTES*/
+
+section.perguntas{
+    padding: 80px 4%;
+    font-family: 'Open Sans', sans-serif;
+    color: #fff;
+    background-color: #075f9b;
+    box-shadow: 0 0 40px 10px #2724eb86; /* coloca um efeito de sombreamento */
+
+}
+
+.title{
+    font-size: 30px;
+    text-align: center;
+    margin-top: 80px;
+    margin-bottom: 40px;
+    text-decoration: none;
+}
+
+
+.questions-container{
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.question{
+    border-bottom: 1px solid rgba(255, 255, 255, 0.199); /*linhas brancas em baixo do texto*/
+   
+    
+}
+.question button{
+    width: 100%;
+    margin: 15px;
+    background-color: #1d28bd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 15px;
+    border:none;
+    outline: none;
+    font-size: 15px;
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 1.1s;
+    border-radius: 20px;
+}
+.question p{
+    font-size: 12px;
+    max-height: 0;
+    opacity: 0;
+    line-height: 1.5;
+    overflow: hidden;
+    transition: all 0.6s ease;
+}
+.question i{
+    transition: transform 0.5s ease-in ;
+    color: #f8f8f8d5;
+    font-size: 20px;
+}
+
+/*add this class when click*/
+.question p.show{
+    max-height: 200px; 
+    opacity: 1;
+    padding:0px 15px 30px 15px;
+}
+.question button .d-arrow.rotate{
+    transform: rotate(180deg);
+}
+
+/* ESTILO DA GALERIA DE LIVROS */
+
+.galeria{
+    margin: 80px;
+    margin-bottom: 200px;
+
+}
+
+.galeria p{
+    font-size: 15px;
+}
+
+.galeria h2{
+    font-size: 40px;
+    color: black;
+    margin: 40px;
+}
+
+.gallery {
+    margin-top: 100px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    grid-gap: 10px;
+}
+
+.image {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.image img {
+    width: 90%;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.image img:hover {
+    transform: scale(1.1);
+}
+
+/* ESTILO DO RODAPÉ*/
+
+footer{
+    padding: 40px 4%;
+    box-shadow: 0 0 40px 10px #0011ff25;
+    background-color: rgba(5, 5, 66, 0.986);
+}
+
+footer .flex{
+    justify-content: space-between;
+}
+
+footer img{
+    border: 0;
+    border-radius: 30px;
+    width: 100px;
+    cursor: pointer;
+}
+
+
+
+footer .line-footer p {
+    color: rgba(255, 255, 255, 0.356);
+    margin: 8px 0% ;
+    font-size: 17px;
+    text-align: center;
+}
+
+.custom-line{
+    border: none;
+    height: 2px;
+    background-color: rgba(255, 255, 255, 0.281);
+    margin: 20px 0;
+}
+
+
+/*ESSA FUNÇÃO DEIXA O SITE RESPONSIVO PARA SE ADPTAR E TER UMA MELHOR INTERAÇÃO NO CELULAR, TABLET, ETC*/
+
+@media screen and (max-width: 1190px){
+    .menu-desktop, .ngc-contato{ /*Está ocultando o 'menu' e 'contato'*/
+        display: none;
+    }
+
+    
+    /* CLASSES GERAIS */
+    .flex{
+        flex-direction: column-reverse;
+    }
+    
+    /* CABEÇALHO */
+    .menu-desktop, .ngc-contato{ /*Está ocultando o 'menu' e 'contato'*/
+        display: none; 
+    }
+    
+    /* TOPO DO SITE*/
+
+    .topo-do-site img{
+        padding: 10%;
+        border-radius: 200px;
+    }
+
+    .topo-do-site{
+        padding: 0px 8%;
+    }
+
+    .topo-do-site .text-topo-site h1{
+        line-height: 40px;
+        margin-top: 100px;
+        font-size: 28px;
+    }
+    
+     /*ESPECIALIDADES*/
+    
+    section.especialidades .flex{
+        gap: 0px;
+        padding: 0 4%;   
+    }
+
+    .especialidades .titulo{
+        font-size: 25px;
+        gap: 0px;
+    }
+    
+    .especialidades .especialidades-box{
+        background-color: #066699;
+        color: #fff;
+        padding: 20px;
+        border-radius: 20px;
+        margin-top: 45px;
+        transition: .3s;
+    }
+    
+    .especialidades .especialidades-box:hover{
+        transform: scale(1.05);
+        box-shadow: 0 0 50px #ebe6e679;
+    }
+    
+    .especialidades .especialidades-box i{
+        font-size: 50px;
+        color: rgb(255, 255, 255);
+        
+    }
+    
+    .especialidades .especialidades-box h3{
+        font-size: 17px;
+        margin: 30px 0;
+    }
+    
+    .especialidades .especialidades-box p{
+        font-size: 13px;
+    
+    }
+    
+}
+
+
